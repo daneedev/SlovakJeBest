@@ -9,7 +9,7 @@
   "author": "DaneeSkripter",
   "license": "MIT",
   "dependencies": {
-    "ejs": "^3.1.10",
+    "ejs": "^4.0.1",
     "express": "^4.21.2",
     "express-rate-limit": "^7.4.1"
   }
